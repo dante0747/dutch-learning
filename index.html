@@ -1,0 +1,975 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Dutch Lesson Notes — Vocabulary, Grammar & Important Notes</title>
+  <style>
+    :root {
+      --color-primary: #2563EB;
+      --color-primary-light: #DBEAFE;
+      --color-accent: #F97316;
+      --color-background: #F8FAFC;
+      --color-surface: #FFFFFF;
+      --color-text: #111827;
+      --color-text-muted: #5B6472;
+      --color-success: #14B8A6;
+      --color-error: #E11D48;
+      --color-border: #D8E0EA;
+
+      --bg: var(--color-background);
+      --paper: var(--color-surface);
+      --paper-strong: var(--color-surface);
+      --ink: var(--color-text);
+      --muted: var(--color-text-muted);
+      --line: var(--color-border);
+      --accent: var(--color-accent);
+      --accent-2: var(--color-primary);
+      --accent-3: var(--color-success);
+      --accent-4: var(--color-error);
+      --soft: #FEF3C7;
+      --green-soft: #CCFBF1;
+      --rose-soft: #FFE4E6;
+      --blue-soft: var(--color-primary-light);
+      --yellow-soft: #FEF9C3;
+      --cyan-soft: #CFFAFE;
+      --shadow: 0 28px 80px rgba(15, 23, 42, .14);
+      --shadow-soft: 0 16px 42px rgba(15, 23, 42, .08);
+      --radius: 14px;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; text-size-adjust: 100%; }
+    body {
+      margin: 0;
+      min-width: 320px;
+      background:
+        linear-gradient(120deg, rgba(37, 99, 235, .12) 0 16%, transparent 16% 100%),
+        linear-gradient(240deg, rgba(20, 184, 166, .12) 0 14%, transparent 14% 100%),
+        linear-gradient(320deg, rgba(249, 115, 22, .10) 0 12%, transparent 12% 100%),
+        repeating-linear-gradient(135deg, rgba(37, 99, 235, .055) 0 1px, transparent 1px 22px),
+        linear-gradient(180deg, #F8FAFC 0%, #FFFFFF 45%, #F0FDFA 100%),
+        var(--bg);
+      color: var(--ink);
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      line-height: 1.55;
+    }
+    a, button, input, summary { -webkit-tap-highlight-color: transparent; }
+    .wrap {
+      width: min(100%, 1180px);
+      margin: 0 auto;
+      padding: clamp(16px, 4vw, 44px) clamp(14px, 3vw, 30px) 72px;
+    }
+    header.hero {
+      background:
+        linear-gradient(135deg, rgba(255,255,255,.98), rgba(219,234,254,.96) 38%, rgba(204,251,241,.90) 68%, rgba(255,247,237,.94)),
+        var(--paper);
+      border: 1px solid rgba(37, 99, 235, .18);
+      border-radius: calc(var(--radius) + 4px);
+      padding: clamp(26px, 6vw, 64px);
+      box-shadow: var(--shadow);
+      position: relative;
+      overflow: hidden;
+      isolation: isolate;
+    }
+    header.hero:before,
+    header.hero:after {
+      content: "";
+      position: absolute;
+      inset: auto 0 0 auto;
+      pointer-events: none;
+      z-index: -1;
+    }
+    header.hero:before {
+      width: 62%;
+      height: 100%;
+      background:
+        linear-gradient(115deg, transparent 0 36%, rgba(249,115,22,.22) 36% 37.5%, transparent 37.5% 100%),
+        linear-gradient(130deg, transparent 0 50%, rgba(37,99,235,.22) 50% 51.5%, transparent 51.5% 100%),
+        linear-gradient(150deg, transparent 0 64%, rgba(20,184,166,.20) 64% 65.5%, transparent 65.5% 100%),
+        linear-gradient(165deg, transparent 0 78%, rgba(225,29,72,.16) 78% 79.5%, transparent 79.5% 100%);
+      right: 0;
+      top: 0;
+    }
+    header.hero:after {
+      width: 100%;
+      height: 9px;
+      left: 0;
+      bottom: 0;
+      background: linear-gradient(90deg, var(--accent), #FACC15, var(--accent-3), var(--accent-2), var(--accent-4));
+    }
+    .eyebrow {
+      display: inline-flex;
+      gap: 8px;
+      align-items: center;
+      color: #0F766E;
+      background: linear-gradient(135deg, var(--green-soft), var(--yellow-soft));
+      border: 1px solid rgba(20, 184, 166, .32);
+      padding: 8px 13px;
+      border-radius: 999px;
+      font-size: 13px;
+      font-weight: 700;
+      letter-spacing: .04em;
+      text-transform: uppercase;
+      box-shadow: 0 8px 24px rgba(20, 184, 166, .16);
+    }
+    h1 {
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      font-size: clamp(34px, 7vw, 76px);
+      line-height: 1;
+      margin: 24px 0 18px;
+      max-width: 900px;
+      letter-spacing: 0;
+      font-weight: 900;
+      color: #0F172A;
+      background: linear-gradient(90deg, #0F172A 0%, #2563EB 46%, #0F766E 78%, #E11D48 100%);
+      -webkit-background-clip: text;
+      background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+    .subtitle { max-width: 780px; font-size: clamp(17px, 2vw, 20px); color: var(--muted); margin: 0; }
+    .meta { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 26px; }
+    .pill {
+      background: rgba(255,255,255,.82);
+      border: 1px solid rgba(37,99,235,.16);
+      border-radius: 999px;
+      padding: 8px 13px;
+      color: #334155;
+      font-size: 14px;
+      box-shadow: 0 8px 22px rgba(15,23,42,.06);
+    }
+    .update-marker {
+      margin: 22px 0 0;
+      padding: 14px 16px 14px 18px;
+      border-left: 4px solid var(--accent);
+      background: linear-gradient(135deg, rgba(255,255,255,.88), rgba(219,234,254,.82), rgba(204,251,241,.62));
+      border-radius: 10px;
+      color: var(--muted);
+      max-width: 780px;
+      box-shadow: 0 10px 28px rgba(15,23,42,.06);
+    }
+    nav {
+      display: flex;
+      gap: 10px;
+      flex-wrap: nowrap;
+      position: sticky;
+      top: 10px;
+      z-index: 10;
+      padding: 10px;
+      overflow-x: auto;
+      overscroll-behavior-x: contain;
+      scrollbar-width: thin;
+      backdrop-filter: blur(18px);
+      background: rgba(255,255,255,.86);
+      border: 1px solid rgba(37,99,235,.16);
+      border-radius: 14px;
+      box-shadow: 0 12px 38px rgba(15,23,42,.10);
+      margin: 20px 0 8px;
+    }
+    nav a {
+      color: var(--accent-2);
+      text-decoration: none;
+      border: 1px solid rgba(37,99,235,.16);
+      background: linear-gradient(135deg, rgba(255,255,255,.96), rgba(219,234,254,.72));
+      border-radius: 10px;
+      padding: 9px 13px;
+      font-weight: 700;
+      font-size: 14px;
+      white-space: nowrap;
+      transition: background .18s ease, color .18s ease, transform .18s ease, border-color .18s ease;
+    }
+    nav a:hover,
+    nav a:focus-visible {
+      background: linear-gradient(135deg, var(--accent-2), #0F766E);
+      border-color: transparent;
+      color: #fff;
+      outline: none;
+      transform: translateY(-1px);
+    }
+    section {
+      margin-top: 34px;
+      background: rgba(255,255,255,.92);
+      border: 1px solid rgba(37,99,235,.13);
+      border-radius: var(--radius);
+      padding: clamp(22px, 3vw, 34px);
+      box-shadow: var(--shadow-soft);
+      scroll-margin-top: 96px;
+      position: relative;
+      overflow: hidden;
+    }
+    section::before {
+      content: "";
+      position: absolute;
+      inset: 0 0 auto;
+      height: 5px;
+      background: linear-gradient(90deg, var(--accent-2), var(--accent-3), #FACC15, var(--accent), var(--accent-4));
+    }
+    section > * {
+      position: relative;
+    }
+    h2 {
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      font-size: clamp(28px, 4vw, 44px);
+      line-height: 1.08;
+      margin: 0 0 18px;
+      letter-spacing: 0;
+      font-weight: 850;
+      color: #0F172A;
+    }
+    h3 { margin: 26px 0 12px; font-size: clamp(19px, 2vw, 22px); color: #1D4ED8; line-height: 1.2; }
+    p.lead { color: var(--muted); max-width: 820px; margin-top: -4px; font-size: 16px; }
+    .search-panel {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 10px;
+      margin: 20px 0;
+    }
+    .search-panel input {
+      width: 100%;
+      padding: 15px 17px;
+      font: inherit;
+      border-radius: 12px;
+      border: 1px solid var(--line);
+      background: rgba(255,255,255,.96);
+      outline: none;
+      box-shadow: inset 0 1px 0 rgba(255,255,255,.90), 0 12px 28px rgba(15,23,42,.06);
+    }
+    .search-panel input:focus { border-color: var(--accent-2); box-shadow: 0 0 0 4px rgba(37,99,235,.14); }
+    table {
+      width: 100%;
+      border-collapse: separate;
+      border-spacing: 0;
+      overflow: hidden;
+      border-radius: 10px;
+      border: 1px solid var(--line);
+      background: var(--paper-strong);
+      margin: 14px 0 22px;
+      box-shadow: 0 12px 28px rgba(15,23,42,.055);
+    }
+    th, td {
+      padding: 12px 14px;
+      text-align: left;
+      vertical-align: top;
+      border-bottom: 1px solid var(--line);
+      overflow-wrap: anywhere;
+    }
+    th {
+      background: linear-gradient(135deg, #EFF6FF, #ECFEFF 50%, #FEF3C7);
+      color: #1E293B;
+      font-size: 13px;
+      letter-spacing: .025em;
+      text-transform: uppercase;
+    }
+    tr:last-child td { border-bottom: 0; }
+    tbody tr:nth-child(even) { background: #F8FBFF; }
+    tbody tr:hover { background: #FFF7ED; }
+    td:first-child { color: #0F766E; font-weight: 750; }
+    td:nth-child(2), td:first-child strong { font-weight: 800; }
+    .cards { display: grid; grid-template-columns: 1fr; gap: 18px; align-items: start; }
+    .card {
+      background: rgba(255,255,255,.96);
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      padding: 20px;
+      box-shadow: 0 12px 28px rgba(15,23,42,.07);
+      position: relative;
+      overflow: hidden;
+    }
+    .card::before {
+      content: "";
+      position: absolute;
+      inset: 0 0 auto;
+      height: 4px;
+      background: linear-gradient(90deg, var(--accent-2), var(--accent-3));
+    }
+    .card:nth-child(3n+2)::before { background: linear-gradient(90deg, var(--accent), #FACC15); }
+    .card:nth-child(3n)::before { background: linear-gradient(90deg, var(--accent-4), var(--accent-2)); }
+    .card > * {
+      position: relative;
+    }
+    .card h3 { margin-top: 0; }
+    .card ul { padding-left: 20px; }
+    .card li + li { margin-top: 6px; }
+    .note {
+      background: linear-gradient(135deg, var(--yellow-soft), var(--blue-soft));
+      border-left: 4px solid var(--accent);
+      border-radius: 10px;
+      padding: 12px 14px;
+      color: #334155;
+    }
+    .two-col { display: grid; grid-template-columns: 1fr; gap: 16px; }
+    .quick-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 230px), 1fr)); gap: 12px; margin: 18px 0 8px; }
+    .quick {
+      background: linear-gradient(145deg, rgba(255,255,255,.98), rgba(219,234,254,.80) 48%, rgba(204,251,241,.72));
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      padding: 15px;
+      box-shadow: 0 10px 24px rgba(15,23,42,.06);
+      border-top: 4px solid var(--accent-2);
+    }
+    .quick:nth-child(2n) { border-top-color: var(--accent-3); }
+    .quick:nth-child(3n) { border-top-color: var(--accent); }
+    .quick:nth-child(4n) { border-top-color: var(--accent-4); }
+    .quick span { display: block; color: var(--muted); font-size: 13px; margin-bottom: 3px; }
+    .quick strong { color: var(--accent-2); }
+    .important-list { display: grid; gap: 10px; padding: 0; list-style: none; }
+    .important-list li {
+      background: rgba(255,255,255,.96);
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      padding: 14px 16px;
+      box-shadow: 0 8px 20px rgba(15,23,42,.05);
+      border-left: 4px solid var(--accent-2);
+    }
+    .important-list li:nth-child(2n) { border-left-color: var(--accent-3); }
+    .important-list li:nth-child(3n) { border-left-color: var(--accent); }
+    .important-list li:nth-child(4n) { border-left-color: var(--accent-4); }
+    .source-note { color: var(--muted); font-size: 14px; margin-top: 18px; }
+    details { border: 1px solid var(--line); border-radius: 8px; padding: 14px 16px; background: #fff; margin-top: 14px; box-shadow: 0 8px 20px rgba(15,23,42,.05); }
+    summary { cursor: pointer; font-weight: 800; color: var(--accent-2); }
+    mark { background: #FEF08A; padding: 0 2px; border-radius: 4px; }
+    footer { color: var(--muted); text-align: center; margin: 34px 0 0; font-size: 14px; }
+    @media (max-width: 980px) {
+      header.hero:before { width: 82%; opacity: .75; }
+      .cards { grid-template-columns: 1fr; }
+      .card table { font-size: 14px; }
+    }
+    @media (max-width: 760px) {
+      body { line-height: 1.5; }
+      .wrap { padding: 14px 10px 48px; }
+      header.hero { border-radius: 18px; }
+      .eyebrow { font-size: 11px; max-width: 100%; }
+      .meta { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
+      .pill { border-radius: 12px; padding: 9px 10px; font-size: 13px; }
+      .update-marker { font-size: 14px; }
+      nav {
+        top: 6px;
+        margin-top: 14px;
+        border-radius: 12px;
+        padding: 8px;
+      }
+      nav a { padding: 8px 11px; font-size: 13px; border-radius: 8px; }
+      section {
+        margin-top: 18px;
+        border-radius: 12px;
+        padding: 18px 12px;
+        scroll-margin-top: 78px;
+      }
+      h1 { margin-top: 18px; }
+      h2 { margin-bottom: 12px; }
+      table {
+        display: block;
+        overflow: visible;
+        max-width: 100%;
+        white-space: normal;
+        border-radius: 12px;
+        border: 0;
+        background: transparent;
+        box-shadow: none;
+      }
+      thead { display: none; }
+      tbody { display: grid; gap: 12px; }
+      tr {
+        display: grid;
+        gap: 0;
+        overflow: hidden;
+        border: 1px solid var(--line);
+        border-radius: 8px;
+        background: rgba(255,255,255,.97);
+        box-shadow: 0 10px 24px rgba(15,23,42,.08);
+      }
+      tbody tr:nth-child(even) { background: rgba(255,255,255,.97); }
+      tbody tr:hover { background: rgba(255,255,255,.97); }
+      th, td {
+        display: grid;
+        grid-template-columns: minmax(88px, 34%) minmax(0, 1fr);
+        gap: 10px;
+        align-items: start;
+        min-width: 0;
+        padding: 11px 12px;
+        white-space: normal;
+        font-size: 14px;
+      }
+      td { border-bottom: 1px solid var(--line); }
+      td:last-child { border-bottom: 0; }
+      td::before {
+        content: attr(data-label);
+        color: #0F766E;
+        font-size: 11px;
+        font-weight: 800;
+        letter-spacing: .04em;
+        text-transform: uppercase;
+      }
+      th { font-size: 11px; }
+      .quick, .card, .important-list li, details { border-radius: 8px; }
+    }
+    @media (max-width: 460px) {
+      .wrap { padding-inline: 8px; }
+      header.hero { padding: 22px 16px 28px; }
+      .subtitle { font-size: 16px; }
+      .meta { grid-template-columns: 1fr; }
+      .search-panel input { padding: 13px 14px; border-radius: 14px; }
+      .quick-grid { gap: 10px; }
+      .card { padding: 16px 12px; }
+      .card ul { padding-left: 18px; }
+      th, td { grid-template-columns: 1fr; gap: 4px; padding: 10px 11px; }
+    }
+    @media print {
+      body { background: #fff; }
+      .wrap { max-width: 100%; padding: 0; }
+      header.hero, section { box-shadow: none; border-color: #ddd; break-inside: avoid; }
+      nav, .search-panel { display: none; }
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header class="hero">
+      <div class="eyebrow">Dutch learning · Batch 1</div>
+      <h1>Vocabulary, Grammar & Important Notes</h1>
+      <p class="subtitle">A clean study sheet built from your teacher’s screenshots, organized so future classes can be added above this batch.</p>
+      <div class="meta">
+        <span class="pill">Source: 26 screenshots</span>
+        <span class="pill">Vocabulary: 194 entries</span>
+        <span class="pill">Grammar: 14 focused notes</span>
+        <span class="pill">Reusable HTML</span>
+      </div>
+      <div class="update-marker"><strong>Future update spot:</strong> add the next class above “Batch 1” so the newest notes stay on top.</div>
+    </header>
+
+    <nav aria-label="Page navigation">
+      <a href="#quick">Quick review</a>
+      <a href="#vocabulary">Vocabulary</a>
+      <a href="#grammar">Grammar</a>
+      <a href="#phrases">Phrases</a>
+      <a href="#examples">Examples</a>
+      <a href="#pronunciation">Pronunciation</a>
+      <a href="#notes">Important notes</a>
+    </nav>
+
+    <!-- Add future lesson sections above this comment and before Batch 1 content if you want newest notes on top. -->
+
+    <section id="quick">
+      <h2>Quick review</h2>
+      <p class="lead">The core patterns that appeared repeatedly in the screenshots.</p>
+      <div class="quick-grid">
+        <div class="quick"><span>Verb position</span><strong>Conjugated verb = place 2</strong><br>Extra verbs go at the end.</div>
+        <div class="quick"><span>Standard order</span><strong>Subject · verb · time · other · place · extra verb</strong><br>Time before place.</div>
+        <div class="quick"><span>Main-clause connectors</span><strong>Maar · En · Of · Want · Dus</strong><br>M.E.O.W.D.</div>
+        <div class="quick"><span>Need</span><strong>hebben + nodig</strong><br>Ik heb hulp nodig.</div>
+        <div class="quick"><span>Question form</span><strong>Verb + subject</strong><br>Is de tas van haar?</div>
+        <div class="quick"><span>Articles</span><strong>de / het / een</strong><br>Plural nouns always use de.</div>
+      </div>
+    </section>
+
+    <section id="vocabulary">
+      <h2>Vocabulary bank</h2>
+      <p class="lead">Searchable table of Dutch words and short phrases from the screenshots.</p>
+      <div class="search-panel">
+        <input id="searchInput" type="search" placeholder="Search Dutch, English, or notes…" aria-label="Search tables">
+      </div>
+      <table class='data-table'>
+<thead><tr><th>Category</th><th>Dutch</th><th>English</th><th>Notes / example</th></tr></thead><tbody>
+<tr><td>Core verbs &amp; life</td><td>trouwen</td><td>to marry</td><td></td></tr>
+<tr><td>Core verbs &amp; life</td><td>leven</td><td>to live</td><td></td></tr>
+<tr><td>Core verbs &amp; life</td><td>wonen</td><td>to live / reside</td><td>Ik woon in Amsterdam; ik woon alleen.</td></tr>
+<tr><td>Core verbs &amp; life</td><td>overlijden</td><td>to pass away</td><td>Mijn vader is overleden.</td></tr>
+<tr><td>Core verbs &amp; life</td><td>werken</td><td>to work</td><td>Ik werk; jij werkt; wij werken.</td></tr>
+<tr><td>Core verbs &amp; life</td><td>eten</td><td>to eat</td><td>Ik eet; jij eet; wij eten.</td></tr>
+<tr><td>Core verbs &amp; life</td><td>lopen</td><td>to walk</td><td>Ik loop; je loopt; wij lopen.</td></tr>
+<tr><td>Core verbs &amp; life</td><td>wandelen</td><td>to walk / go for a walk</td><td></td></tr>
+<tr><td>Core verbs &amp; life</td><td>huren</td><td>to rent</td><td>Ik huur; je huurt; wij huren.</td></tr>
+<tr><td>Core verbs &amp; life</td><td>gokken</td><td>to gamble</td><td></td></tr>
+<tr><td>Core verbs &amp; life</td><td>bukken</td><td>to bend down / crouch</td><td></td></tr>
+<tr><td>Core verbs &amp; life</td><td>leeftijd</td><td>age</td><td>Hoe oud ben je? Wat is je leeftijd?</td></tr>
+<tr><td>Core verbs &amp; life</td><td>tijd</td><td>time</td><td></td></tr>
+<tr><td>Core verbs &amp; life</td><td>kinderen</td><td>children</td><td>Heb je kinderen? Hebben jullie kinderen?</td></tr>
+<tr><td>Core verbs &amp; life</td><td>de vader</td><td>father</td><td>Mijn vader is overleden.</td></tr>
+<tr><td>Core verbs &amp; life</td><td>de familie</td><td>family</td><td>Mijn hele familie woont in Iran.</td></tr>
+<tr><td>Core verbs &amp; life</td><td>jarig zijn</td><td>to have one’s birthday</td><td>Ik ben jarig; hij is jarig; wij zijn jarig.</td></tr>
+<tr><td>Core verbs &amp; life</td><td>honger hebben</td><td>to be hungry</td><td>Ik heb honger; zij heeft honger.</td></tr>
+<tr><td>Core verbs &amp; life</td><td>gelukkig</td><td>happy</td><td>Ik ben gelukkig.</td></tr>
+<tr><td>Core verbs &amp; life</td><td>blij</td><td>happy / glad</td><td>Ik ben blij.</td></tr>
+<tr><td>Core verbs &amp; life</td><td>geweldig</td><td>amazing / great</td><td>Ik ben geweldig.</td></tr>
+<tr><td>Core verbs &amp; life</td><td>de Iraanse nationaliteit</td><td>Iranian nationality</td><td></td></tr>
+<tr><td>Core verbs &amp; life</td><td>sinds</td><td>since</td><td></td></tr>
+<tr><td>Work &amp; professions</td><td>de bakker</td><td>baker</td><td>Professions usually take de.</td></tr>
+<tr><td>Work &amp; professions</td><td>de advocaat</td><td>lawyer</td><td></td></tr>
+<tr><td>Work &amp; professions</td><td>de consultant</td><td>consultant</td><td></td></tr>
+<tr><td>Work &amp; professions</td><td>de bankier</td><td>banker</td><td></td></tr>
+<tr><td>Work &amp; professions</td><td>de cassière</td><td>cashier</td><td></td></tr>
+<tr><td>Work &amp; professions</td><td>de docent</td><td>teacher</td><td>Stress: docént.</td></tr>
+<tr><td>Work &amp; professions</td><td>het restaurant</td><td>restaurant</td><td>Jij werkt in het restaurant.</td></tr>
+<tr><td>Work &amp; professions</td><td>op kantoor</td><td>at the office</td><td>Werk je thuis of op kantoor?</td></tr>
+<tr><td>Work &amp; professions</td><td>thuis</td><td>at home</td><td>Ik werk thuis.</td></tr>
+<tr><td>Work &amp; professions</td><td>vanuit huis</td><td>from home</td><td>Ik werk vanuit huis.</td></tr>
+<tr><td>Work &amp; professions</td><td>de kantoordag</td><td>office day</td><td>Na een kantoordag.</td></tr>
+<tr><td>Work &amp; professions</td><td>vertrekken</td><td>to leave / depart</td><td>Ik vertrek van kantoor om half vijf.</td></tr>
+<tr><td>Work &amp; professions</td><td>reizen</td><td>to travel</td><td>Moet je ver/lang reizen?</td></tr>
+<tr><td>Home, shopping &amp; daily life</td><td>het huis</td><td>house</td><td>Wij wonen in hetzelfde huis.</td></tr>
+<tr><td>Home, shopping &amp; daily life</td><td>de auto</td><td>car</td><td></td></tr>
+<tr><td>Home, shopping &amp; daily life</td><td>de tafel</td><td>table</td><td></td></tr>
+<tr><td>Home, shopping &amp; daily life</td><td>de stoel</td><td>chair</td><td>het stoeltje = little chair.</td></tr>
+<tr><td>Home, shopping &amp; daily life</td><td>de schoen</td><td>shoe</td><td>het schoentje = little shoe.</td></tr>
+<tr><td>Home, shopping &amp; daily life</td><td>het boek</td><td>book</td><td>In het boek staan ook vragen.</td></tr>
+<tr><td>Home, shopping &amp; daily life</td><td>het broodje</td><td>sandwich / roll</td><td></td></tr>
+<tr><td>Home, shopping &amp; daily life</td><td>het biertje</td><td>small beer</td><td>Diminutive: het.</td></tr>
+<tr><td>Home, shopping &amp; daily life</td><td>boodschappen doen</td><td>to do groceries / shopping</td><td>Ik ga boodschappen doen.</td></tr>
+<tr><td>Home, shopping &amp; daily life</td><td>de supermarkt</td><td>supermarket</td><td>De enige supermarkt.</td></tr>
+<tr><td>Home, shopping &amp; daily life</td><td>de markt</td><td>market</td><td>Op de markt.</td></tr>
+<tr><td>Home, shopping &amp; daily life</td><td>de winkel</td><td>shop</td><td>Wanneer zijn de winkels open?</td></tr>
+<tr><td>Home, shopping &amp; daily life</td><td>de meeste winkels</td><td>most shops</td><td></td></tr>
+<tr><td>Home, shopping &amp; daily life</td><td>de meeste mensen</td><td>most people</td><td></td></tr>
+<tr><td>Home, shopping &amp; daily life</td><td>dicht</td><td>closed</td><td>Ze zijn dicht op zondag.</td></tr>
+<tr><td>Home, shopping &amp; daily life</td><td>dichtbij</td><td>nearby / close by</td><td></td></tr>
+<tr><td>Home, shopping &amp; daily life</td><td>hetzelfde</td><td>the same</td><td>Wij wonen in hetzelfde huis.</td></tr>
+<tr><td>Home, shopping &amp; daily life</td><td>dezelfde</td><td>the same</td><td>Wij hebben dezelfde schoenen.</td></tr>
+<tr><td>Home, shopping &amp; daily life</td><td>de enige</td><td>the only one</td><td>Ben jij de enige die in Nederland woont?</td></tr>
+<tr><td>Home, shopping &amp; daily life</td><td>alleen</td><td>only / alone</td><td>Ik woon alleen; ik doe alleen boodschappen.</td></tr>
+<tr><td>Home, shopping &amp; daily life</td><td>de buurt</td><td>neighborhood</td><td>Ik heb een Albert Heijn in mijn buurt.</td></tr>
+<tr><td>Home, shopping &amp; daily life</td><td>duur</td><td>expensive</td><td>Het is een beetje duur.</td></tr>
+<tr><td>Home, shopping &amp; daily life</td><td>goedkoop</td><td>cheap</td><td></td></tr>
+<tr><td>Home, shopping &amp; daily life</td><td>de klant</td><td>customer</td><td>Een loyale klant.</td></tr>
+<tr><td>Home, shopping &amp; daily life</td><td>het lijstje</td><td>small list</td><td>Ik maak een lijstje.</td></tr>
+<tr><td>Home, shopping &amp; daily life</td><td>nodig</td><td>necessary / needed</td><td>Ik heb vijf appels nodig.</td></tr>
+<tr><td>Home, shopping &amp; daily life</td><td>de appel</td><td>apple</td><td>Ik heb vijf appels nodig.</td></tr>
+<tr><td>Home, shopping &amp; daily life</td><td>de hulp</td><td>help</td><td>We hebben hulp nodig.</td></tr>
+<tr><td>Home, shopping &amp; daily life</td><td>de melk</td><td>milk</td><td>Waar staat de melk?</td></tr>
+<tr><td>Home, shopping &amp; daily life</td><td>de handdoek</td><td>towel</td><td>Waar liggen de handdoeken?</td></tr>
+<tr><td>Home, shopping &amp; daily life</td><td>de agenda</td><td>calendar / diary</td><td>Waar ligt mijn agenda?</td></tr>
+<tr><td>Home, shopping &amp; daily life</td><td>de kast</td><td>cupboard / closet</td><td>Mijn favoriete boek ligt/staat in de kast.</td></tr>
+<tr><td>Home, shopping &amp; daily life</td><td>de muur</td><td>wall</td><td>Ik wil de muren verven.</td></tr>
+<tr><td>Home, shopping &amp; daily life</td><td>verven / schilderen</td><td>to paint</td><td></td></tr>
+<tr><td>Home, shopping &amp; daily life</td><td>de verf</td><td>paint</td><td></td></tr>
+<tr><td>Home, shopping &amp; daily life</td><td>meubels</td><td>furniture</td><td></td></tr>
+<tr><td>Home, shopping &amp; daily life</td><td>zweten</td><td>to sweat</td><td>Zweet je?</td></tr>
+<tr><td>Home, shopping &amp; daily life</td><td>de maaltijd</td><td>meal</td><td>Eén maaltijd.</td></tr>
+<tr><td>Home, shopping &amp; daily life</td><td>lekker</td><td>tasty / nice</td><td>Ik vind kaas lekker; lekker bezig!</td></tr>
+<tr><td>Home, shopping &amp; daily life</td><td>heerlijk</td><td>delicious / lovely</td><td></td></tr>
+<tr><td>Home, shopping &amp; daily life</td><td>gezond</td><td>healthy</td><td>Eet je liever gezond of ongezond?</td></tr>
+<tr><td>Home, shopping &amp; daily life</td><td>ongezond</td><td>unhealthy</td><td></td></tr>
+<tr><td>Time, days &amp; numbers</td><td>maandagochtend</td><td>Monday morning</td><td>Also: maandagmorgen.</td></tr>
+<tr><td>Time, days &amp; numbers</td><td>maandagmorgen</td><td>Monday morning</td><td></td></tr>
+<tr><td>Time, days &amp; numbers</td><td>op maandag</td><td>on Monday</td><td>Use op with days and dates.</td></tr>
+<tr><td>Time, days &amp; numbers</td><td>op 21 juni</td><td>on 21 June</td><td></td></tr>
+<tr><td>Time, days &amp; numbers</td><td>van maandag tot en met vrijdag</td><td>from Monday through Friday</td><td></td></tr>
+<tr><td>Time, days &amp; numbers</td><td>het weekend</td><td>weekend</td><td>Fijn weekend!</td></tr>
+<tr><td>Time, days &amp; numbers</td><td>de dag</td><td>day</td><td>Fijne dag!</td></tr>
+<tr><td>Time, days &amp; numbers</td><td>het dagdeel</td><td>part of the day</td><td>Dagdelen: ochtend, middag, avond, nacht.</td></tr>
+<tr><td>Time, days &amp; numbers</td><td>de ochtend</td><td>morning</td><td>’s ochtends = in the morning.</td></tr>
+<tr><td>Time, days &amp; numbers</td><td>de middag</td><td>afternoon</td><td>’s middags = in the afternoon.</td></tr>
+<tr><td>Time, days &amp; numbers</td><td>de avond</td><td>evening</td><td>’s avonds = in the evening.</td></tr>
+<tr><td>Time, days &amp; numbers</td><td>de nacht</td><td>night</td><td>’s nachts = at night.</td></tr>
+<tr><td>Time, days &amp; numbers</td><td>vanochtend</td><td>this morning</td><td></td></tr>
+<tr><td>Time, days &amp; numbers</td><td>vanmiddag</td><td>this afternoon</td><td></td></tr>
+<tr><td>Time, days &amp; numbers</td><td>vanavond</td><td>this evening / tonight</td><td>Vanavond eet ik pizza.</td></tr>
+<tr><td>Time, days &amp; numbers</td><td>vannacht</td><td>last night / tonight</td><td>Context decides: previous or upcoming night.</td></tr>
+<tr><td>Time, days &amp; numbers</td><td>morgenochtend</td><td>tomorrow morning</td><td></td></tr>
+<tr><td>Time, days &amp; numbers</td><td>kortgeleden</td><td>recently / a short time ago</td><td></td></tr>
+<tr><td>Time, days &amp; numbers</td><td>recent / recentelijk / onlangs</td><td>recently</td><td></td></tr>
+<tr><td>Time, days &amp; numbers</td><td>vroeg</td><td>early</td><td></td></tr>
+<tr><td>Time, days &amp; numbers</td><td>vroeger</td><td>earlier / in the past</td><td></td></tr>
+<tr><td>Time, days &amp; numbers</td><td>vaak</td><td>often</td><td></td></tr>
+<tr><td>Time, days &amp; numbers</td><td>meestal</td><td>usually / mostly</td><td></td></tr>
+<tr><td>Time, days &amp; numbers</td><td>soms</td><td>sometimes</td><td></td></tr>
+<tr><td>Time, days &amp; numbers</td><td>een kwartier</td><td>15 minutes</td><td></td></tr>
+<tr><td>Time, days &amp; numbers</td><td>een half uur</td><td>30 minutes</td><td></td></tr>
+<tr><td>Time, days &amp; numbers</td><td>drie kwartier</td><td>45 minutes</td><td></td></tr>
+<tr><td>Time, days &amp; numbers</td><td>een uur</td><td>60 minutes / one hour</td><td></td></tr>
+<tr><td>Time, days &amp; numbers</td><td>de eerste keer</td><td>the first time</td><td>Ordinal numbers: eerste, tweede, derde…</td></tr>
+<tr><td>Time, days &amp; numbers</td><td>de tweede keer</td><td>the second time</td><td></td></tr>
+<tr><td>Time, days &amp; numbers</td><td>de derde keer</td><td>the third time</td><td></td></tr>
+<tr><td>Time, days &amp; numbers</td><td>de vierde keer</td><td>the fourth time</td><td></td></tr>
+<tr><td>Time, days &amp; numbers</td><td>de vijfde keer</td><td>the fifth time</td><td></td></tr>
+<tr><td>Time, days &amp; numbers</td><td>de zesde</td><td>the sixth</td><td></td></tr>
+<tr><td>Time, days &amp; numbers</td><td>de zevende</td><td>the seventh</td><td></td></tr>
+<tr><td>Time, days &amp; numbers</td><td>de achtste</td><td>the eighth</td><td></td></tr>
+<tr><td>Time, days &amp; numbers</td><td>de negende</td><td>the ninth</td><td></td></tr>
+<tr><td>Time, days &amp; numbers</td><td>de tiende</td><td>the tenth</td><td></td></tr>
+<tr><td>Time, days &amp; numbers</td><td>één</td><td>one</td><td>Use accent when you mean the number 1.</td></tr>
+<tr><td>Time, days &amp; numbers</td><td>een</td><td>a/an</td><td>Without accent: article.</td></tr>
+<tr><td>Travel &amp; events</td><td>de stad</td><td>city</td><td>Ik ga de stad bezoeken.</td></tr>
+<tr><td>Travel &amp; events</td><td>bezoeken</td><td>to visit</td><td></td></tr>
+<tr><td>Travel &amp; events</td><td>Keulen</td><td>Cologne</td><td>Ik ga naar Keulen.</td></tr>
+<tr><td>Travel &amp; events</td><td>Hamburg</td><td>Hamburg</td><td>Is het je eerste keer in Hamburg?</td></tr>
+<tr><td>Travel &amp; events</td><td>de vlucht</td><td>flight</td><td></td></tr>
+<tr><td>Travel &amp; events</td><td>het vliegtuig</td><td>airplane</td><td></td></tr>
+<tr><td>Travel &amp; events</td><td>het vliegveld</td><td>airport</td><td></td></tr>
+<tr><td>Travel &amp; events</td><td>vliegen</td><td>to fly</td><td>We vliegen ’s nachts.</td></tr>
+<tr><td>Travel &amp; events</td><td>op vakantie gaan</td><td>to go on vacation</td><td>Mijn moeder gaat morgen op vakantie.</td></tr>
+<tr><td>Travel &amp; events</td><td>terugkomen</td><td>to come back</td><td>Ik kom terug op… Pronunciation: terug ≈ trug.</td></tr>
+<tr><td>Travel &amp; events</td><td>waar naartoe?</td><td>where to?</td><td>Waar ga je naartoe?</td></tr>
+<tr><td>Travel &amp; events</td><td>het feestje</td><td>party</td><td>Ga jij naar het feestje?</td></tr>
+<tr><td>Travel &amp; events</td><td>het evenement</td><td>event</td><td></td></tr>
+<tr><td>Travel &amp; events</td><td>het muziekfestival</td><td>music festival</td><td>Ik ga zaterdag naar een leuk muziekfestival.</td></tr>
+<tr><td>Travel &amp; events</td><td>het strand</td><td>beach</td><td>Wij gaan naar het strand.</td></tr>
+<tr><td>Travel &amp; events</td><td>langskomen</td><td>to come by</td><td>Ik kan niet langskomen.</td></tr>
+<tr><td>Travel &amp; events</td><td>de wandeling</td><td>walk</td><td>Ik maak vanavond een lange wandeling.</td></tr>
+<tr><td>Travel &amp; events</td><td>het station</td><td>station</td><td>Ik breng haar naar het station.</td></tr>
+<tr><td>Learning, language &amp; text</td><td>vertalen</td><td>to translate</td><td>Kan jij de tekst vertalen?</td></tr>
+<tr><td>Learning, language &amp; text</td><td>vertellen</td><td>to tell</td><td>Kan je mij vertellen over je weekend?</td></tr>
+<tr><td>Learning, language &amp; text</td><td>studeren</td><td>to study</td><td>Stress: studéren.</td></tr>
+<tr><td>Learning, language &amp; text</td><td>leren</td><td>to learn</td><td>Ik leer; wij leren.</td></tr>
+<tr><td>Learning, language &amp; text</td><td>lezen</td><td>to read</td><td>Ik lees.</td></tr>
+<tr><td>Learning, language &amp; text</td><td>zeggen</td><td>to say</td><td></td></tr>
+<tr><td>Learning, language &amp; text</td><td>nazeggen</td><td>to repeat / say after</td><td></td></tr>
+<tr><td>Learning, language &amp; text</td><td>vragen</td><td>to ask</td><td>Mag ik u iets vragen?</td></tr>
+<tr><td>Learning, language &amp; text</td><td>de vraag</td><td>question</td><td>Een vraag stellen.</td></tr>
+<tr><td>Learning, language &amp; text</td><td>een vraag stellen</td><td>to ask a question</td><td>Not: een vraag vragen.</td></tr>
+<tr><td>Learning, language &amp; text</td><td>de tekst</td><td>text</td><td>Waar gaat de tekst over?</td></tr>
+<tr><td>Learning, language &amp; text</td><td>het woord</td><td>word</td><td>De woorden zoek je op.</td></tr>
+<tr><td>Learning, language &amp; text</td><td>opzoeken</td><td>to look up</td><td>Separable: ik zoek de woorden op.</td></tr>
+<tr><td>Learning, language &amp; text</td><td>de zin</td><td>sentence</td><td>Elke zin.</td></tr>
+<tr><td>Learning, language &amp; text</td><td>de taal</td><td>language</td><td>Nederlands is een makkelijke taal.</td></tr>
+<tr><td>Learning, language &amp; text</td><td>Nederlands</td><td>Dutch</td><td>Use capital N.</td></tr>
+<tr><td>Learning, language &amp; text</td><td>Engels</td><td>English</td><td></td></tr>
+<tr><td>Learning, language &amp; text</td><td>het Jeugdjournaal</td><td>youth news program</td><td></td></tr>
+<tr><td>Learning, language &amp; text</td><td>de jeugd</td><td>youth</td><td></td></tr>
+<tr><td>Learning, language &amp; text</td><td>zangles</td><td>singing class</td><td>Ik heb zangles.</td></tr>
+<tr><td>Learning, language &amp; text</td><td>zingen</td><td>to sing</td><td>Ik zing.</td></tr>
+<tr><td>Learning, language &amp; text</td><td>spelen</td><td>to play</td><td>Ik speel piano; klassieke muziek spelen.</td></tr>
+<tr><td>Learning, language &amp; text</td><td>de Delftse methode</td><td>the Delft method</td><td>Volgens de Delftse methode leren we praten.</td></tr>
+<tr><td>Learning, language &amp; text</td><td>volgens</td><td>according to</td><td>Volgens de tekst; volgens het boek.</td></tr>
+<tr><td>Learning, language &amp; text</td><td>de toets</td><td>test</td><td>Wat voor type toets is het?</td></tr>
+<tr><td>Learning, language &amp; text</td><td>oefenen</td><td>to practice</td><td>Kan je ook een toets doen/oefenen?</td></tr>
+<tr><td>Learning, language &amp; text</td><td>het doel</td><td>goal / purpose</td><td>Wat is het doel van die vragen?</td></tr>
+<tr><td>Learning, language &amp; text</td><td>praten / spreken</td><td>to talk / speak</td><td>Als ze te snel praten/spreken.</td></tr>
+<tr><td>Adjectives, adverbs &amp; connectors</td><td>groot</td><td>big</td><td></td></tr>
+<tr><td>Adjectives, adverbs &amp; connectors</td><td>klein</td><td>small</td><td></td></tr>
+<tr><td>Adjectives, adverbs &amp; connectors</td><td>makkelijk</td><td>easy</td><td>Nederlands is makkelijk.</td></tr>
+<tr><td>Adjectives, adverbs &amp; connectors</td><td>moeilijk</td><td>difficult</td><td></td></tr>
+<tr><td>Adjectives, adverbs &amp; connectors</td><td>slecht</td><td>bad</td><td>Ik heb vannacht slecht geslapen.</td></tr>
+<tr><td>Adjectives, adverbs &amp; connectors</td><td>veel</td><td>much / many / a lot</td><td></td></tr>
+<tr><td>Adjectives, adverbs &amp; connectors</td><td>weinig</td><td>little / few</td><td></td></tr>
+<tr><td>Adjectives, adverbs &amp; connectors</td><td>heel</td><td>very</td><td></td></tr>
+<tr><td>Adjectives, adverbs &amp; connectors</td><td>ver</td><td>far</td><td>Moet je ver reizen?</td></tr>
+<tr><td>Adjectives, adverbs &amp; connectors</td><td>lang</td><td>long</td><td>Moet je lang reizen?</td></tr>
+<tr><td>Adjectives, adverbs &amp; connectors</td><td>snel</td><td>fast</td><td>Spreken ze te snel?</td></tr>
+<tr><td>Adjectives, adverbs &amp; connectors</td><td>te snel</td><td>too fast</td><td></td></tr>
+<tr><td>Adjectives, adverbs &amp; connectors</td><td>liever</td><td>rather / prefer</td><td>Werk je liever thuis of op kantoor?</td></tr>
+<tr><td>Adjectives, adverbs &amp; connectors</td><td>eigenlijk</td><td>actually</td><td>Ik heb eigenlijk geen tijd.</td></tr>
+<tr><td>Adjectives, adverbs &amp; connectors</td><td>maar</td><td>but</td><td>Main-clause connector.</td></tr>
+<tr><td>Adjectives, adverbs &amp; connectors</td><td>en</td><td>and</td><td>Main-clause connector.</td></tr>
+<tr><td>Adjectives, adverbs &amp; connectors</td><td>of</td><td>or</td><td>Main-clause connector.</td></tr>
+<tr><td>Adjectives, adverbs &amp; connectors</td><td>want</td><td>because</td><td>Main-clause connector.</td></tr>
+<tr><td>Adjectives, adverbs &amp; connectors</td><td>dus</td><td>so</td><td>Main-clause connector.</td></tr>
+<tr><td>Adjectives, adverbs &amp; connectors</td><td>daarom</td><td>therefore / that’s why</td><td></td></tr>
+<tr><td>Adjectives, adverbs &amp; connectors</td><td>dan</td><td>then / than</td><td></td></tr>
+<tr><td>Adjectives, adverbs &amp; connectors</td><td>daarna</td><td>after that</td><td></td></tr>
+<tr><td>Adjectives, adverbs &amp; connectors</td><td>na</td><td>after</td><td>Na een dag op kantoor.</td></tr>
+<tr><td>Adjectives, adverbs &amp; connectors</td><td>naar</td><td>to</td><td>Naar huis; naar Utrecht.</td></tr>
+<tr><td>Adjectives, adverbs &amp; connectors</td><td>meer</td><td>more / anymore</td><td>Wil je meer salade? Geen hulp meer.</td></tr>
+<tr><td>Adjectives, adverbs &amp; connectors</td><td>ook nog</td><td>also / additionally</td><td></td></tr>
+<tr><td>Adjectives, adverbs &amp; connectors</td><td>zo</td><td>that way / like this</td><td></td></tr>
+<tr><td>Adjectives, adverbs &amp; connectors</td><td>als</td><td>if / when</td><td>Als ik alles heb; als je de tekst goed kent.</td></tr>
+<tr><td>Adjectives, adverbs &amp; connectors</td><td>iets / wat</td><td>something</td><td>Mag ik u iets/wat vragen?</td></tr>
+<tr><td>Adjectives, adverbs &amp; connectors</td><td>geen</td><td>no / not any</td><td>Ik drink geen koffie meer.</td></tr>
+</tbody></table>
+    </section>
+
+    <section id="grammar">
+      <h2>Grammar notes</h2>
+      <p class="lead">The most important grammar points from class, cleaned up and grouped by topic.</p>
+      <div class="cards">
+        <article class="card"><h3>Verb conjugation: regular verbs</h3>
+<p>The usual starting point is the <strong>ik-vorm</strong>: remove <strong>-en</strong> from the infinitive.</p>
+<table><thead><tr><th>Person</th><th>werken</th><th>eten</th><th>lopen</th><th>huren</th></tr></thead><tbody>
+<tr><td>ik</td><td>werk</td><td>eet</td><td>loop</td><td>huur</td></tr>
+<tr><td>jij / je</td><td>werkt</td><td>eet</td><td>loopt</td><td>huurt</td></tr>
+<tr><td>hij / zij</td><td>werkt</td><td>eet</td><td>loopt</td><td>huurt</td></tr>
+<tr><td>wij / we</td><td>werken</td><td>eten</td><td>lopen</td><td>huren</td></tr>
+<tr><td>jullie</td><td>werken</td><td>eten</td><td>lopen</td><td>huren</td></tr>
+<tr><td>zij / ze</td><td>werken</td><td>eten</td><td>lopen</td><td>huren</td></tr>
+</tbody></table>
+<p class="note"><strong>Important:</strong> with <em>jij/je</em>, the final <strong>-t</strong> disappears when the verb comes before the subject: <em>Jij werkt</em> → <em>Werk jij?</em> / <em>Morgen werk jij.</em></p>
+</article><article class="card"><h3>Zijn and hebben</h3>
+<div class="two-col">
+<table><thead><tr><th>Zijn = to be</th><th>Example</th></tr></thead><tbody>
+<tr><td>ik ben</td><td>Ik ben jarig.</td></tr>
+<tr><td>je bent</td><td>Je bent thuis.</td></tr>
+<tr><td>hij/zij/het is</td><td>Het is wit.</td></tr>
+<tr><td>wij/we zijn</td><td>Wij zijn jarig.</td></tr>
+</tbody></table>
+<table><thead><tr><th>Hebben = to have</th><th>Example</th></tr></thead><tbody>
+<tr><td>ik heb</td><td>Ik heb een piano.</td></tr>
+<tr><td>je hebt</td><td>Je hebt honger.</td></tr>
+<tr><td>hij/zij/het heeft</td><td>Zij heeft honger.</td></tr>
+<tr><td>wij/we hebben</td><td>Wij hebben tijd.</td></tr>
+</tbody></table>
+</div>
+<p class="note">Questions: <em>Heb je kinderen?</em> / <em>Heeft hij kinderen?</em></p>
+</article><article class="card"><h3>Articles: de / het / een</h3>
+<ul>
+<li><strong>de</strong> and <strong>het</strong> both mean <strong>the</strong>.</li>
+<li><strong>een</strong> means <strong>a/an</strong>.</li>
+<li>Plural nouns always use <strong>de</strong>: <em>de boeken, de stoelen</em>.</li>
+<li>Singular nouns must be learned as either <strong>de</strong> or <strong>het</strong>.</li>
+<li>Professions are usually <strong>de</strong>: <em>de bakker, de advocaat, de docent</em>.</li>
+<li>Diminutives are always <strong>het</strong>: <em>de stoel → het stoeltje</em>, <em>de schoen → het schoentje</em>.</li>
+</ul>
+</article><article class="card"><h3>Pronouns</h3>
+<table><thead><tr><th>Person</th><th>Subject</th><th>Object</th><th>Possessive example</th></tr></thead><tbody>
+<tr><td>1e enkelvoud</td><td>ik</td><td>mij / me</td><td>mijn naam</td></tr>
+<tr><td>2e enkelvoud</td><td>jij / je / u</td><td>jou / je / u</td><td>jouw / je naam</td></tr>
+<tr><td>3e enkelvoud</td><td>hij / zij / ze / het</td><td>hem / haar</td><td>zijn naam / haar naam</td></tr>
+<tr><td>1e meervoud</td><td>wij / we</td><td>ons</td><td>onze naam</td></tr>
+<tr><td>2e meervoud</td><td>jullie / u</td><td>jullie / u</td><td>jullie naam</td></tr>
+<tr><td>3e meervoud</td><td>zij / ze</td><td>hen / hun / ze</td><td>hun naam</td></tr>
+</tbody></table>
+<p class="note">Examples: <em>Ik bel jou/je vanavond.</em> <em>Ik werk met jou, haar, hem of jullie.</em></p>
+</article><article class="card"><h3>Time and parts of the day</h3>
+<table><thead><tr><th>Part</th><th>General</th><th>This…</th><th>Example</th></tr></thead><tbody>
+<tr><td>morning</td><td>’s ochtends</td><td>vanochtend</td><td>Ik ga ’s ochtends naar yoga.</td></tr>
+<tr><td>afternoon</td><td>’s middags</td><td>vanmiddag</td><td>Ik werk vanmiddag.</td></tr>
+<tr><td>evening</td><td>’s avonds</td><td>vanavond</td><td>Vanavond eet ik pizza.</td></tr>
+<tr><td>night</td><td>’s nachts</td><td>vannacht</td><td>We vliegen ’s nachts.</td></tr>
+</tbody></table>
+<p class="note">Use <strong>op</strong> with days and dates: <em>op maandag</em>, <em>op 21 juni</em>. Use <strong>om</strong> with clock time: <em>om tien uur</em>, <em>om half twaalf</em>.</p>
+</article><article class="card"><h3>Clock time</h3>
+<table><thead><tr><th>Digital</th><th>Dutch</th></tr></thead><tbody>
+<tr><td>10:00</td><td>het is tien uur</td></tr>
+<tr><td>10:05</td><td>vijf over tien</td></tr>
+<tr><td>10:10</td><td>tien over tien</td></tr>
+<tr><td>10:15</td><td>kwart over tien</td></tr>
+<tr><td>10:20</td><td>tien voor half elf</td></tr>
+<tr><td>10:25</td><td>vijf voor half elf</td></tr>
+<tr><td>10:30</td><td>half elf</td></tr>
+<tr><td>10:35</td><td>vijf over half elf</td></tr>
+<tr><td>10:40</td><td>tien over half elf / twintig voor elf</td></tr>
+<tr><td>10:45</td><td>kwart voor elf</td></tr>
+<tr><td>10:50</td><td>tien voor elf</td></tr>
+<tr><td>10:55</td><td>vijf voor elf</td></tr>
+<tr><td>11:00</td><td>elf uur</td></tr>
+</tbody></table>
+<p class="note"><strong>Hoe lang duurt de les?</strong> asks duration. <strong>Tot hoe laat duurt de les?</strong> asks until what time it lasts.</p>
+</article><article class="card"><h3>Hebben + nodig</h3>
+<p><strong>hebben + nodig</strong> means <strong>to need</strong>.</p>
+<ul>
+<li><em>Ik heb vijf appels nodig.</em> — I need five apples.</li>
+<li><em>We hebben hulp nodig.</em> — We need help.</li>
+<li><em>Heb je iets nodig?</em> — Do you need anything?</li>
+<li><em>Voor een week heb ik veel nodig.</em> — For a week I need a lot.</li>
+</ul>
+</article><article class="card"><h3>Staan and liggen</h3>
+<p>Dutch often uses <strong>staan</strong> or <strong>liggen</strong> where English simply says “is/are”.</p>
+<ul>
+<li><em>Alles staat op de lijst.</em> — Everything is on the list.</li>
+<li><em>Het nieuws staat in de krant.</em> — The news is in the newspaper.</li>
+<li><em>De informatie staat op de website.</em> — The information is on the website.</li>
+<li><em>Waar liggen de appels?</em> — Where are the apples?</li>
+<li><em>Waar ligt mijn agenda?</em> — Where is my diary/calendar?</li>
+</ul>
+</article><article class="card"><h3>Main-clause sentence structure</h3>
+<p>The conjugated verb is always in <strong>position 2</strong>. The subject and conjugated verb stay next to each other. Extra verbs go at the end.</p>
+<table><thead><tr><th>Subject</th><th>Conjugated verb</th><th>Time</th><th>Other</th><th>Place</th><th>Extra verb</th></tr></thead><tbody>
+<tr><td>Ik</td><td>ga</td><td>morgen</td><td>met Laura</td><td>thuis</td><td>koken</td></tr>
+<tr><td>Ik</td><td>moet</td><td>morgen</td><td>mijn moeder</td><td>naar het station</td><td>brengen</td></tr>
+</tbody></table>
+<p class="note">Standard order: <strong>time before place</strong>. Example: <em>Ik moet morgen mijn moeder naar het station brengen.</em></p>
+</article><article class="card"><h3>Inversion</h3>
+<p>You can place another element at the front to emphasize it. The conjugated verb still stays in position 2, so the subject and verb switch places.</p>
+<ul>
+<li><em>Ik ga morgen misschien met Laura thuis koken.</em></li>
+<li><em>Morgen ga ik misschien met Laura thuis koken.</em></li>
+<li><em>Je moet aan het einde van de dag de lampen uitdoen.</em></li>
+<li><em>Aan het einde van de dag moet je de lampen uitdoen.</em></li>
+</ul>
+</article><article class="card"><h3>Connecting main clauses: M.E.O.W.D</h3>
+<p>You can connect two main clauses with <strong>maar, en, of, want, dus</strong>. Each main clause keeps normal main-clause word order.</p>
+<ul>
+<li><em>Ik moet morgen mijn moeder bellen, want ik wil haar iets vertellen.</em></li>
+<li><em>Ik moet morgen mijn moeder naar het station brengen, maar ik heb eigenlijk geen tijd.</em></li>
+<li><em>Ik moet morgen mijn moeder naar het station brengen, dus ik kan niet langskomen.</em></li>
+<li><em>Mijn moeder gaat morgen op vakantie en ik breng haar naar het station.</em></li>
+<li><em>Ik maak vanavond een lange wandeling of ik ga naar de sportschool.</em></li>
+</ul>
+</article><article class="card"><h3>Question sentences</h3>
+<ul>
+<li>Yes/no question: switch the subject and the conjugated verb. <em>De tas is van haar.</em> → <em>Is de tas van haar?</em></li>
+<li>Question words go at the front: <em>Waarom is de tas van haar?</em></li>
+</ul>
+<table><thead><tr><th>Question word</th><th>Meaning</th><th>Example</th></tr></thead><tbody>
+<tr><td>Welke</td><td>which</td><td>Welke dag heb je Nederlandse les? Welke sportles doe je?</td></tr>
+<tr><td>Waarom</td><td>why</td><td>Waarom leer je Nederlands?</td></tr>
+<tr><td>Wanneer</td><td>when</td><td>Wanneer heb je Nederlandse les?</td></tr>
+<tr><td>Hoeveel</td><td>how many</td><td>Hoeveel keer heb je zangles per week?</td></tr>
+<tr><td>Hoe vaak</td><td>how often</td><td>Hoe vaak speel je piano?</td></tr>
+<tr><td>Hoe</td><td>how</td><td>Hoe gaat het?</td></tr>
+<tr><td>Wie</td><td>who</td><td>Wie is je docent?</td></tr>
+<tr><td>Wat</td><td>what</td><td>Wat is je naam?</td></tr>
+<tr><td>Waar</td><td>where</td><td>Waar staat de melk?</td></tr>
+</tbody></table>
+</article><article class="card"><h3>Subordinate clause with als</h3>
+<p><strong>Als</strong> can mean <strong>if</strong> or <strong>when</strong>. In the examples from class, the verb goes to the end of the subordinate clause.</p>
+<ul>
+<li><em>Als ik alles heb…</em> — When/if I have everything…</li>
+<li><em>Die doe je alleen als je de tekst goed kent.</em> — You only do that if you know the text well.</li>
+<li><em>Wat doe je als je de woorden niet kent?</em> — What do you do if you don’t know the words?</li>
+</ul>
+</article><article class="card"><h3>Separable verbs</h3>
+<p>Some verbs split in a main sentence.</p>
+<ul>
+<li><strong>opzoeken</strong> → <em>Ik zoek de woorden op.</em></li>
+<li><strong>uitdoen</strong> → <em>Je moet de lampen uitdoen.</em> / <em>Doe de lampen uit.</em></li>
+<li><strong>meelopen</strong> → <em>Ik loop wel even met u mee.</em></li>
+</ul>
+</article>
+      </div>
+    </section>
+
+    <section id="phrases">
+      <h2>Useful phrases & questions</h2>
+      <p class="lead">Greetings, classroom questions, travel questions, and practical conversational patterns.</p>
+      <table class='data-table'>
+<thead><tr><th>Group</th><th>Dutch</th><th>English / meaning</th></tr></thead><tbody>
+<tr><td>Greetings</td><td>Goedemorgen</td><td>Good morning</td></tr>
+<tr><td>Greetings</td><td>Goedemiddag</td><td>Good afternoon</td></tr>
+<tr><td>Greetings</td><td>Goededag</td><td>Good day</td></tr>
+<tr><td>Greetings</td><td>Goedenavond</td><td>Good evening</td></tr>
+<tr><td>Greetings</td><td>Dag!</td><td>Hello / bye</td></tr>
+<tr><td>Greetings</td><td>Hoi! / Hallo! / Hey! / Hee!</td><td>Hi / hello</td></tr>
+<tr><td>Goodbyes</td><td>Doei! / Doeg!</td><td>Bye — spoken language</td></tr>
+<tr><td>Goodbyes</td><td>Tot ziens!</td><td>See you</td></tr>
+<tr><td>Goodbyes</td><td>Tot later!</td><td>See you later</td></tr>
+<tr><td>Goodbyes</td><td>Tot zo! / Tot zometeen!</td><td>See you soon — when you know you’ll see the person soon, same day</td></tr>
+<tr><td>Goodbyes</td><td>Tot straks!</td><td>See you later — later the same day</td></tr>
+<tr><td>Goodbyes</td><td>Tot vanavond!</td><td>See you tonight</td></tr>
+<tr><td>Goodbyes</td><td>Tot morgen!</td><td>See you tomorrow</td></tr>
+<tr><td>Goodbyes</td><td>Tot overmorgen!</td><td>See you the day after tomorrow</td></tr>
+<tr><td>Goodbyes</td><td>Tot snel!</td><td>See you soon</td></tr>
+<tr><td>Goodbyes</td><td>Tot volgende week!</td><td>See you next week</td></tr>
+<tr><td>Goodbyes</td><td>Tot de volgende keer!</td><td>Until next time</td></tr>
+<tr><td>Goodbyes</td><td>Zie je later!</td><td>See you later</td></tr>
+<tr><td>Good wishes</td><td>Fijne avond!</td><td>Have a nice evening</td></tr>
+<tr><td>Good wishes</td><td>Fijne dag!</td><td>Have a nice day</td></tr>
+<tr><td>Good wishes</td><td>Fijn weekend!</td><td>Have a nice weekend</td></tr>
+<tr><td>Good wishes</td><td>Welterusten! / Slaap lekker!</td><td>Good night / sleep well</td></tr>
+<tr><td>Classroom &amp; daily questions</td><td>Hoe oud ben je?</td><td>How old are you?</td></tr>
+<tr><td>Classroom &amp; daily questions</td><td>Wat is je leeftijd?</td><td>What is your age?</td></tr>
+<tr><td>Classroom &amp; daily questions</td><td>Heb je kinderen?</td><td>Do you have children?</td></tr>
+<tr><td>Classroom &amp; daily questions</td><td>Op welke dagen werk jij?</td><td>On which days do you work?</td></tr>
+<tr><td>Classroom &amp; daily questions</td><td>Wat doe jij in het weekend?</td><td>What do you do on the weekend?</td></tr>
+<tr><td>Classroom &amp; daily questions</td><td>Werk je thuis of op kantoor?</td><td>Do you work at home or at the office?</td></tr>
+<tr><td>Classroom &amp; daily questions</td><td>Werk je liever thuis of op kantoor?</td><td>Do you prefer to work from home or at the office?</td></tr>
+<tr><td>Classroom &amp; daily questions</td><td>Hoe laat moet je ’s ochtends op kantoor zijn?</td><td>What time must you be at the office in the morning?</td></tr>
+<tr><td>Classroom &amp; daily questions</td><td>Moet je ver/lang reizen?</td><td>Do you have to travel far/long?</td></tr>
+<tr><td>Classroom &amp; daily questions</td><td>Hoe laat ben je thuis na een kantoordag?</td><td>What time are you home after an office day?</td></tr>
+<tr><td>Classroom &amp; daily questions</td><td>Wat doe je ’s avonds?</td><td>What do you do in the evening?</td></tr>
+<tr><td>Classroom &amp; daily questions</td><td>Maak je zelf ook klassieke of jazzmuziek?</td><td>Do you also make/play classical or jazz music yourself?</td></tr>
+<tr><td>Learning</td><td>Kan jij de tekst vertalen?</td><td>Can you translate the text?</td></tr>
+<tr><td>Learning</td><td>Kan je mij vertellen over je weekend?</td><td>Can you tell me about your weekend?</td></tr>
+<tr><td>Learning</td><td>Mag ik u iets vragen? / Mag ik u wat vragen?</td><td>May I ask you something?</td></tr>
+<tr><td>Learning</td><td>Kan ik een vraag stellen?</td><td>Can I ask a question?</td></tr>
+<tr><td>Learning</td><td>Waar gaat/ging de tekst over?</td><td>What is/was the text about?</td></tr>
+<tr><td>Learning</td><td>Wat doe je als je de woorden niet kent?</td><td>What do you do if you don’t know the words?</td></tr>
+<tr><td>Learning</td><td>Ik kan de woorden opzoeken.</td><td>I can look up the words.</td></tr>
+<tr><td>Learning</td><td>Wat doe je als ze te snel praten/spreken?</td><td>What do you do if they speak too fast?</td></tr>
+<tr><td>Travel</td><td>Waar ga je naartoe?</td><td>Where are you going?</td></tr>
+<tr><td>Travel</td><td>Is het je eerste keer in Hamburg?</td><td>Is it your first time in Hamburg?</td></tr>
+<tr><td>Travel</td><td>Ik ga de stad bezoeken.</td><td>I’m going to visit the city.</td></tr>
+<tr><td>Travel</td><td>Ik kom terug op…</td><td>I come back on…</td></tr>
+<tr><td>Travel</td><td>Ga jij naar het feestje? Nee, en jij?</td><td>Are you going to the party? No, and you?</td></tr>
+<tr><td>Useful patterns</td><td>Ik denk het niet.</td><td>I don’t think so.</td></tr>
+<tr><td>Useful patterns</td><td>Ik denk het.</td><td>I think so.</td></tr>
+<tr><td>Useful patterns</td><td>Ik hoop het.</td><td>I hope so.</td></tr>
+<tr><td>Useful patterns</td><td>Ik weet het / ’t.</td><td>I know.</td></tr>
+<tr><td>Useful patterns</td><td>Laten we beginnen!</td><td>Let’s start!</td></tr>
+<tr><td>Useful patterns</td><td>Lekker bezig!</td><td>Well done / keep it up!</td></tr>
+</tbody></table>
+    </section>
+
+    <section id="examples">
+      <h2>Example sentences</h2>
+      <p class="lead">Sentences worth memorizing because they show grammar patterns in context.</p>
+      <table class='data-table'>
+<thead><tr><th>Topic</th><th>Dutch</th><th>English</th></tr></thead><tbody>
+<tr><td>Conjugation &amp; inversion</td><td>Jij werkt in het restaurant.</td><td>You work in the restaurant.</td></tr>
+<tr><td>Conjugation &amp; inversion</td><td>Werk jij in het restaurant?</td><td>Do you work in the restaurant?</td></tr>
+<tr><td>Conjugation &amp; inversion</td><td>Jij werkt morgen in het restaurant.</td><td>You work in the restaurant tomorrow.</td></tr>
+<tr><td>Conjugation &amp; inversion</td><td>Morgen werk jij in het restaurant.</td><td>Tomorrow you work in the restaurant.</td></tr>
+<tr><td>Being &amp; having</td><td>Ik ben jarig.</td><td>It is my birthday.</td></tr>
+<tr><td>Being &amp; having</td><td>Ik heb een piano.</td><td>I have a piano.</td></tr>
+<tr><td>Being &amp; having</td><td>Ik heb honger.</td><td>I am hungry.</td></tr>
+<tr><td>Days &amp; routines</td><td>Ik werk meestal van maandag tot en met vrijdag.</td><td>I usually work from Monday through Friday.</td></tr>
+<tr><td>Days &amp; routines</td><td>Ik ga meestal naar buiten met vrienden of boodschappen doen.</td><td>I usually go outside with friends or do groceries.</td></tr>
+<tr><td>Days &amp; routines</td><td>Ik ben recent begonnen met Nederlands leren.</td><td>I recently started learning Dutch.</td></tr>
+<tr><td>Part of the day</td><td>Ik ga altijd ’s ochtends naar yoga.</td><td>I always go to yoga in the morning.</td></tr>
+<tr><td>Part of the day</td><td>’s Avonds drink ik geen koffie meer.</td><td>In the evening I don’t drink coffee anymore.</td></tr>
+<tr><td>Part of the day</td><td>We gaan op vakantie. We vliegen ’s nachts.</td><td>We are going on vacation. We fly at night.</td></tr>
+<tr><td>Preferences</td><td>Ik hou van kaas.</td><td>I like/love cheese.</td></tr>
+<tr><td>Preferences</td><td>Ik vind kaas lekker.</td><td>I think cheese is tasty / I like cheese.</td></tr>
+<tr><td>Need</td><td>Voor een week heb ik veel nodig.</td><td>For a week I need a lot.</td></tr>
+<tr><td>Need</td><td>Heb je iets nodig?</td><td>Do you need anything?</td></tr>
+<tr><td>Staan &amp; liggen</td><td>Alles staat op de lijst.</td><td>Everything is on the list.</td></tr>
+<tr><td>Staan &amp; liggen</td><td>Het nieuws staat in de krant.</td><td>The news is in the newspaper.</td></tr>
+<tr><td>Staan &amp; liggen</td><td>Waar liggen de appels?</td><td>Where are the apples?</td></tr>
+<tr><td>Staan &amp; liggen</td><td>Mijn favoriete boek staat/ligt in de kast.</td><td>My favorite book is in the cupboard/closet.</td></tr>
+<tr><td>Time</td><td>Het is vijf over tien.</td><td>It is 10:05.</td></tr>
+<tr><td>Time</td><td>Het is tien voor half elf.</td><td>It is 10:20.</td></tr>
+<tr><td>Time</td><td>Het is half elf.</td><td>It is 10:30.</td></tr>
+<tr><td>Time</td><td>Het is kwart voor elf.</td><td>It is 10:45.</td></tr>
+<tr><td>Main-clause word order</td><td>Ik ga morgen met Laura thuis koken.</td><td>I am going to cook at home with Laura tomorrow.</td></tr>
+<tr><td>Main-clause word order</td><td>Morgen ga ik misschien met Laura thuis koken.</td><td>Tomorrow I might cook at home with Laura.</td></tr>
+<tr><td>Main-clause word order</td><td>Ik moet morgen mijn moeder naar het station brengen.</td><td>I have to bring my mother to the station tomorrow.</td></tr>
+<tr><td>Main-clause word order</td><td>Aan het einde van de dag moet je de lampen uitdoen.</td><td>At the end of the day you have to turn off the lights.</td></tr>
+<tr><td>Connectors</td><td>Ik moet morgen mijn moeder bellen, want ik wil haar iets vertellen.</td><td>I have to call my mother tomorrow, because I want to tell her something.</td></tr>
+<tr><td>Connectors</td><td>Ik moet morgen mijn moeder naar het station brengen, maar ik heb eigenlijk geen tijd.</td><td>I have to bring my mother to the station tomorrow, but actually I don’t have time.</td></tr>
+<tr><td>Connectors</td><td>Ik moet morgen mijn moeder naar het station brengen, dus ik kan niet langskomen.</td><td>I have to bring my mother to the station tomorrow, so I can’t come by.</td></tr>
+<tr><td>Connectors</td><td>Mijn moeder gaat morgen op vakantie en ik breng haar naar het station.</td><td>My mother is going on vacation tomorrow and I bring her to the station.</td></tr>
+<tr><td>Connectors</td><td>Ik maak vanavond een lange wandeling of ik ga naar de sportschool.</td><td>I will take a long walk tonight or I will go to the gym.</td></tr>
+<tr><td>Questions</td><td>De tas is van haar. → Is de tas van haar?</td><td>The bag is hers. → Is the bag hers?</td></tr>
+<tr><td>Questions</td><td>Waarom is de tas van haar?</td><td>Why is the bag hers?</td></tr>
+<tr><td>Subordinate clause</td><td>Die doe je alleen als je de tekst goed kent.</td><td>You only do that if you know the text well.</td></tr>
+</tbody></table>
+    </section>
+
+    <section id="pronunciation">
+      <h2>Pronunciation notes</h2>
+      <p class="lead">Small sound and spelling reminders that appeared in the lesson screenshots.</p>
+      <table class='data-table'>
+<thead><tr><th>Feature</th><th>Note</th><th>Examples</th></tr></thead><tbody>
+<tr><td>sch</td><td>Sounds close to “sg”</td><td>boodschappen, Schiphol, schoon</td></tr>
+<tr><td>ng</td><td>As in dingen</td><td>dingen</td></tr>
+<tr><td>nk</td><td>As in koninkje</td><td>koninkje</td></tr>
+<tr><td>ij / ei</td><td>Same sound in many words</td><td>blij/wij/jij/zij; weinig/eiland/eind/geit</td></tr>
+<tr><td>long vs short vowels</td><td>Pay attention to syllables</td><td>bakker vs baker; eten vs rennen</td></tr>
+<tr><td>terug</td><td>Often sounds like “trug”</td><td>Ik kom terug op…</td></tr>
+</tbody></table>
+    </section>
+
+    <section id="notes">
+      <h2>Important notes</h2>
+      <ul class="important-list">
+        <li><strong>Nederlands</strong>, <strong>Engels</strong>, and nationalities/languages are capitalized.</li><li>Use <strong>bij</strong> with shops: <em>Ik doe boodschappen bij Albert Heijn.</em></li><li>Use <strong>op</strong> with days and dates: <em>op maandag</em>, <em>op 21 juni</em>.</li><li>Use <strong>om</strong> for exact time: <em>om tien uur</em>, <em>om half twaalf</em>.</li><li><strong>een</strong> = a/an; <strong>één</strong> = one.</li><li><strong>Hoe laat…?</strong> asks clock time. <strong>Hoe lang…?</strong> asks duration.</li><li><strong>geen … meer</strong> means “no … anymore”: <em>Ik drink geen koffie meer.</em></li><li><strong>wel even</strong> can make an offer sound quick/easy: <em>Ik doe het wel even.</em></li><li><strong>Die doe je alleen als je de tekst goed kent</strong> is a useful example of a main clause plus an <em>als</em>-clause.</li><li>The Delft method note from class: <em>Volgens de Delftse methode leren we praten.</em></li>
+      </ul>
+      <details>
+        <summary>Culture / reading note</summary>
+        <p>Books mentioned in the screenshots: <em>Arthur Japin — Wat stilte wil</em> and <em>Een schitterend gebrek</em>.</p>
+      </details>
+      <p class="source-note">Prepared from the provided screenshots and lightly cleaned for readability. Duplicate time screenshots were consolidated.</p>
+    </section>
+
+    <footer>Veel succes met Nederlands leren — keep adding new lessons above Batch 1.</footer>
+  </div>
+  <script>
+    const input = document.getElementById('searchInput');
+    const tables = Array.from(document.querySelectorAll('.data-table'));
+    document.querySelectorAll('table').forEach(table => {
+      const headers = Array.from(table.querySelectorAll('thead th')).map(th => th.innerText.trim());
+      table.querySelectorAll('tbody tr').forEach(row => {
+        Array.from(row.cells).forEach((cell, index) => {
+          cell.dataset.label = headers[index] || '';
+        });
+      });
+    });
+    input?.addEventListener('input', () => {
+      const q = input.value.trim().toLowerCase();
+      tables.forEach(table => {
+        Array.from(table.tBodies[0].rows).forEach(row => {
+          const text = row.innerText.toLowerCase();
+          row.style.display = text.includes(q) ? '' : 'none';
+        });
+      });
+    });
+  </script>
+</body>
+</html>
